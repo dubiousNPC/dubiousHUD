@@ -1410,5 +1410,15 @@ return {
 		DBSVialsFlashRunes = function(data)
 			interface.flashRunes(type(data) == 'table' and data.seconds or nil)
 		end,
+		HUDTransparencyChange = function(data)
+			if vialsHud then
+				vialsHud.layout.props.alpha = data.alpha
+				vialsHud:update()
+			end
+			if runesHud then
+				runesHud.layout.props.alpha = data.alpha
+				runesHud:update()
+			end
+		end,
 	},
 }
