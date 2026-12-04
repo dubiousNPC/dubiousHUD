@@ -804,11 +804,11 @@ return {
 		BSCompass_ClearAllOverlays = function()
 			interface.clearAllOverlays()
 		end,
----		HUDTransparencyChange = function(data)
----			if compassHud then
----				compassHud.layout.props.alpha = data.alpha
----				compassHud:update()
----			end
----		end,
+		HUDTransparencyChange = function(data)
+			if compassHud then
+				compassHud.layout.props.alpha = data.alpha
+				compassHud:update()
+			end
+		end,
 	},
 }

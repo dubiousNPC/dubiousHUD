@@ -1419,6 +1419,7 @@ return {
 				runesHud.layout.props.alpha = data.alpha
 				runesHud:update()
 			end
+			
 		end,
 	},
 }
